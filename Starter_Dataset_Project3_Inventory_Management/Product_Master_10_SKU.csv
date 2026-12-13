@@ -1,0 +1,11 @@
+﻿Product_ID,Product,Pack_Size,Category,Unit_Cost,Selling_Price,Shelf_Life_Month,Lead_Time_Days,Safety_Stock_Days,Minimum_Batch,Monthly_Capacity,Order_Cost,Holding_Rate_Year
+SF-500,Siomay Frozen,Pouch 500 g,Main Dish,20000,32000,18,9,12,200,5400,350000,0.22
+DA-500,Dimsum Ayam,Pouch 500 g,Main Dish,24000,38000,21,10,14,180,4200,375000,0.24
+BG-500,Bakso Goreng,Pouch 500 g,Main Dish,22000,35000,20,8,12,180,3800,340000,0.23
+TB-400,Tahu Bakso,Pouch 400 g,Snack,15500,26000,16,7,14,150,4300,315000,0.22
+LM-300,Lumpia Mini,Pouch 300 g,Snack,13000,22000,15,8,10,150,5000,285000,0.21
+SS-350,Sosis Solo,Pouch 350 g,Snack,17000,28000,14,10,12,150,3500,300000,0.22
+RM-400,Risol Mayo,Pouch 400 g,Snack,14000,24000,13,9,10,120,3300,275000,0.21
+PC-300,Pisang Cokelat,Pouch 300 g,Dessert,11000,19000,10,7,9,120,3100,250000,0.2
+KK-450,Kroket Kentang,Pouch 450 g,Snack,12000,21000,12,11,12,100,2600,265000,0.21
+PA-250,Pastel Abon,Pouch 250 g,Snack,10000,18000,11,10,10,100,2300,245000,0.2

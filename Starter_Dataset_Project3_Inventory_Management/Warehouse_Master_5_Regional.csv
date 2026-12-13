@@ -1,0 +1,6 @@
+﻿Warehouse_ID,Warehouse,Service_Area,Unit_Capacity,Demand_Share_Reference,Type
+WH-JKT,Gudang Jakarta,Jabodetabek & Jawa Barat,18000,0.35,Utama
+WH-SBY,Gudang Surabaya,"Jawa Tengah, Jawa Timur & Bali",14000,0.25,Regional
+WH-MDN,Gudang Medan,Sumatera,9000,0.15,Regional
+WH-BPN,Gudang Balikpapan,Kalimantan,6500,0.12,Regional Baru
+WH-MKS,Gudang Makassar,Sulawesi,7000,0.13,Regional Baru

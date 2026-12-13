@@ -1,0 +1,10 @@
+﻿Parameter,Value,Usage_Note
+Days per Month,30,Calendar basis for daily demand
+Fast Moving Threshold (MoC ≤),1.5,Lower MoC indicates faster inventory movement
+Overstock Threshold (MoC ≥),3.0,Available stock covers at least three months
+ABC Cutoff A,0.8,Cumulative annual consumption value
+ABC Cutoff B,0.95,Cumulative annual consumption value
+Scenario Demand Increase,0.2,Stress test
+Scenario Lead Time Delay,3,Additional days
+Transfer Target Cover (Days),30,Post-transfer target
+Inventory Review Date,2026-11-03,Project reference date
