@@ -1,6 +1,6 @@
 # Inventory Management: Efficient Stock Control Strategy
 
-![Rencana redistribusi Dimsum Ayam antar gudang](assets/inventory-redistribution.svg)
+![Rencana redistribusi Dimsum Ayam antar gudang](inventory-redistribution.svg)
 
 Studi kasus pengendalian stok untuk 10 SKU makanan beku di 5 gudang regional. Proyek ini menjawab satu pertanyaan: stok mana yang berisiko habis, mana yang berlebih, dan tindakan apa yang paling tepat (transfer antar gudang, percepat pesanan yang sudah ada, batalkan pesanan, atau clearance) sebelum membuat PO baru.
 
